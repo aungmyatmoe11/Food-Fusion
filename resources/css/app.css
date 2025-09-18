@@ -1,0 +1,398 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* FoodFusion Design System - All colors, gradients, fonts, etc defined here.
+All colors MUST be HSL.
+*/
+
+@layer base {
+    :root {
+        /* Core Brand Colors - FoodFusion Palette */
+        --background: 45 40% 98%;
+        --foreground: 25 30% 15%;
+
+        --card: 45 25% 97%;
+        --card-foreground: 25 30% 15%;
+
+        --popover: 45 25% 97%;
+        --popover-foreground: 25 30% 15%;
+
+        /* Primary - Warm Terracotta */
+        --primary: 15 70% 55%;
+        --primary-foreground: 45 40% 98%;
+        --primary-light: 15 60% 65%;
+        --primary-dark: 15 80% 45%;
+
+        /* Secondary - Sage Green */
+        --secondary: 80 25% 45%;
+        --secondary-foreground: 45 40% 98%;
+        --secondary-light: 80 20% 55%;
+
+        /* Accent - Warm Cream */
+        --accent: 45 50% 88%;
+        --accent-foreground: 25 30% 25%;
+
+        /* Muted - Soft Neutrals */
+        --muted: 40 15% 92%;
+        --muted-foreground: 25 20% 50%;
+
+        /* Culinary Theme Colors */
+        --spice: 25 85% 60%;
+        --herb: 95 35% 40%;
+        --chocolate: 25 45% 25%;
+        --cream: 45 60% 95%;
+        --olive: 70 30% 35%;
+
+        /* Status Colors */
+        --destructive: 0 84.2% 60.2%;
+        --destructive-foreground: 210 40% 98%;
+        --success: 120 60% 45%;
+        --warning: 45 90% 60%;
+
+        /* UI Elements */
+        --border: 40 20% 88%;
+        --input: 40 20% 95%;
+        --ring: 15 70% 55%;
+
+        /* Design System */
+        --radius: 0.75rem;
+
+        /* Custom Gradients */
+        --gradient-hero: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--spice)));
+        --gradient-card: linear-gradient(180deg, hsl(var(--card)), hsl(var(--accent)));
+        --gradient-accent: linear-gradient(45deg, hsl(var(--accent)), hsl(var(--cream)));
+
+        /* Shadows */
+        --shadow-soft: 0 4px 20px hsl(var(--primary) / 0.1);
+        --shadow-warm: 0 8px 32px hsl(var(--spice) / 0.15);
+        --shadow-elegant: 0 12px 40px hsl(var(--chocolate) / 0.2);
+
+        /* Transitions */
+        --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        --transition-spring: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        --transition-gentle: all 0.2s ease-in-out;
+
+        --sidebar-background: 0 0% 98%;
+        --sidebar-foreground: 240 5.3% 26.1%;
+        --sidebar-primary: 240 5.9% 10%;
+        --sidebar-primary-foreground: 0 0% 98%;
+        --sidebar-accent: 240 4.8% 95.9%;
+        --sidebar-accent-foreground: 240 5.9% 10%;
+        --sidebar-border: 220 13% 91%;
+        --sidebar-ring: 217.2 91.2% 59.8%;
+    }
+
+    .dark {
+        /* Dark Mode - Warm Evening Palette */
+        --background: 25 35% 8%;
+        --foreground: 45 40% 95%;
+
+        --card: 25 30% 12%;
+        --card-foreground: 45 40% 95%;
+
+        --popover: 25 30% 12%;
+        --popover-foreground: 45 40% 95%;
+
+        --primary: 15 70% 60%;
+        --primary-foreground: 25 35% 8%;
+        --primary-light: 15 60% 70%;
+        --primary-dark: 15 80% 50%;
+
+        --secondary: 80 25% 50%;
+        --secondary-foreground: 25 35% 8%;
+        --secondary-light: 80 20% 60%;
+
+        --accent: 25 25% 20%;
+        --accent-foreground: 45 40% 90%;
+
+        --muted: 25 20% 18%;
+        --muted-foreground: 40 15% 70%;
+
+        /* Dark Culinary Colors */
+        --spice: 25 75% 65%;
+        --herb: 95 25% 50%;
+        --chocolate: 25 35% 15%;
+        --cream: 45 30% 85%;
+        --olive: 70 25% 45%;
+
+        --destructive: 0 75% 65%;
+        --destructive-foreground: 25 35% 8%;
+        --success: 120 50% 55%;
+        --warning: 45 85% 70%;
+
+        --border: 25 25% 22%;
+        --input: 25 25% 18%;
+        --ring: 15 70% 60%;
+
+        /* Dark Gradients */
+        --gradient-hero: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--spice)));
+        --gradient-card: linear-gradient(180deg, hsl(var(--card)), hsl(var(--accent)));
+        --gradient-accent: linear-gradient(45deg, hsl(var(--accent)), hsl(var(--chocolate)));
+
+        --sidebar-background: 240 5.9% 10%;
+        --sidebar-foreground: 240 4.8% 95.9%;
+        --sidebar-primary: 224.3 76.3% 48%;
+        --sidebar-primary-foreground: 0 0% 100%;
+        --sidebar-accent: 240 3.7% 15.9%;
+        --sidebar-accent-foreground: 240 4.8% 95.9%;
+        --sidebar-border: 240 3.7% 15.9%;
+        --sidebar-ring: 217.2 91.2% 59.8%;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+
+    body {
+        @apply bg-background text-foreground;
+    }
+
+    /* Custom Scrollbar Styling */
+    ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+        background: hsl(var(--muted));
+        border-radius: 4px;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background: hsl(var(--primary));
+        border-radius: 4px;
+        transition: var(--transition-smooth);
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+        background: hsl(var(--primary-dark));
+    }
+
+    /* Firefox scrollbar styling */
+    * {
+        scrollbar-width: thin;
+        scrollbar-color: hsl(var(--primary)) hsl(var(--muted));
+    }
+
+    /* Animation Utilities */
+    .animate-fade-in {
+        animation: fadeIn 0.6s ease-out forwards;
+    }
+
+    .animate-slide-up {
+        animation: slideUp 0.8s ease-out forwards;
+    }
+
+    .animate-slide-in-left {
+        animation: slideInLeft 0.7s ease-out forwards;
+    }
+
+    .animate-slide-in-right {
+        animation: slideInRight 0.7s ease-out forwards;
+    }
+
+    .animate-scale-in {
+        animation: scaleIn 0.5s ease-out forwards;
+    }
+
+    .animate-bounce-in {
+        animation: bounceIn 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55) forwards;
+    }
+
+    .animate-float {
+        animation: float 3s ease-in-out infinite;
+    }
+
+    .animate-float-right {
+        animation: floatRight 2s ease-in-out infinite;
+    }
+
+    .animate-pulse-glow {
+        animation: pulseGlow 2s ease-in-out infinite;
+    }
+
+    .hover-lift {
+        transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), 
+                    box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        transform: translateY(0);
+    }
+
+    .hover-lift:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 12px 30px hsl(var(--primary) / 0.3);
+    }
+
+    .hover-scale {
+        transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        transform: scale(1);
+    }
+
+    .hover-scale:hover {
+        transform: scale(1.05);
+    }
+
+    .hover-glow {
+        transition: box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .hover-glow:hover {
+        box-shadow: 0 0 25px hsl(var(--primary) / 0.4);
+    }
+
+    /* Keyframes */
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes slideUp {
+        from {
+            opacity: 0;
+            transform: translateY(40px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes slideInLeft {
+        from {
+            opacity: 0;
+            transform: translateX(-40px);
+        }
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+
+    @keyframes slideInRight {
+        from {
+            opacity: 0;
+            transform: translateX(40px);
+        }
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+
+    @keyframes scaleIn {
+        from {
+            opacity: 0;
+            transform: scale(0.8);
+        }
+        to {
+            opacity: 1;
+            transform: scale(1);
+        }
+    }
+
+    @keyframes bounceIn {
+        0% {
+            opacity: 0;
+            transform: scale(0.3);
+        }
+        50% {
+            opacity: 1;
+            transform: scale(1.05);
+        }
+        70% {
+            transform: scale(0.9);
+        }
+        100% {
+            opacity: 1;
+            transform: scale(1);
+        }
+    }
+
+    @keyframes float {
+        0%,
+        100% {
+            transform: translateY(0px);
+        }
+        50% {
+            transform: translateY(-10px);
+        }
+    }
+
+    @keyframes floatRight {
+        0%,
+        100% {
+            transform: translateX(0px);
+        }
+        50% {
+            transform: translateX(8px);
+        }
+    }
+
+    @keyframes pulseGlow {
+        0%,
+        100% {
+            box-shadow: 0 0 5px hsl(var(--primary) / 0.2);
+        }
+        50% {
+            box-shadow: 0 0 20px hsl(var(--primary) / 0.4);
+        }
+    }
+
+    /* Page Transition */
+    .page-transition {
+        animation: pageSlideIn 0.5s ease-out forwards;
+    }
+
+    @keyframes pageSlideIn {
+        from {
+            opacity: 0;
+            transform: translateX(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+
+    /* Staggered Animation */
+    .stagger-animation > * {
+        opacity: 0;
+        transform: translateY(20px);
+        animation: staggerFadeIn 0.6s ease-out forwards;
+    }
+
+    .stagger-animation > *:nth-child(1) {
+        animation-delay: 0.1s;
+    }
+    .stagger-animation > *:nth-child(2) {
+        animation-delay: 0.2s;
+    }
+    .stagger-animation > *:nth-child(3) {
+        animation-delay: 0.3s;
+    }
+    .stagger-animation > *:nth-child(4) {
+        animation-delay: 0.4s;
+    }
+    .stagger-animation > *:nth-child(5) {
+        animation-delay: 0.5s;
+    }
+    .stagger-animation > *:nth-child(6) {
+        animation-delay: 0.6s;
+    }
+
+    @keyframes staggerFadeIn {
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+}

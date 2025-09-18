@@ -1,0 +1,14 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="placeholderGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f3f4f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e5e7eb;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="300" height="200" fill="url(#placeholderGradient)"/>
+  <g opacity="0.3">
+    <circle cx="150" cy="100" r="40" fill="#9ca3af"/>
+    <path d="M130 90 L150 110 L170 90" stroke="#9ca3af" stroke-width="3" fill="none"/>
+  </g>
+  <text x="150" y="160" text-anchor="middle" fill="#6b7280" font-family="Arial, sans-serif" font-size="14">Recipe Image</text>
+</svg>

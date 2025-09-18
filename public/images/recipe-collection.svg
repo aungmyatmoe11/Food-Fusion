@@ -1,0 +1,61 @@
+<svg width="1200" height="400" viewBox="0 0 1200 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7c2d12;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#991b1b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7f1d1d;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="overlay" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#000000;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#000000;stop-opacity:0.6" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="400" fill="url(#bg)"/>
+
+  <!-- Overlay -->
+  <rect width="1200" height="400" fill="url(#overlay)"/>
+
+  <!-- Recipe book elements -->
+  <g opacity="0.08">
+    <!-- Open cookbook -->
+    <rect x="100" y="80" width="200" height="240" fill="white" rx="8"/>
+    <rect x="120" y="100" width="160" height="200" fill="white"/>
+    <line x1="200" y1="100" x2="200" y2="300" stroke="white" stroke-width="2"/>
+
+    <!-- Recipe cards -->
+    <rect x="400" y="120" width="150" height="100" fill="white" rx="4"/>
+    <rect x="420" y="140" width="110" height="60" fill="white"/>
+
+    <rect x="600" y="100" width="150" height="100" fill="white" rx="4"/>
+    <rect x="620" y="120" width="110" height="60" fill="white"/>
+
+    <rect x="800" y="140" width="150" height="100" fill="white" rx="4"/>
+    <rect x="820" y="160" width="110" height="60" fill="white"/>
+
+    <!-- Ingredients -->
+    <circle cx="150" cy="200" r="8" fill="white"/>
+    <circle cx="180" cy="220" r="6" fill="white"/>
+    <circle cx="160" cy="250" r="7" fill="white"/>
+
+    <circle cx="950" cy="180" r="8" fill="white"/>
+    <circle cx="980" cy="200" r="6" fill="white"/>
+    <circle cx="960" cy="230" r="7" fill="white"/>
+
+    <!-- Cooking utensils -->
+    <rect x="50" y="300" width="3" height="60" fill="white"/>
+    <rect x="48" y="300" width="7" height="3" fill="white"/>
+
+    <rect x="1100" y="300" width="3" height="60" fill="white"/>
+    <rect x="1098" y="300" width="7" height="3" fill="white"/>
+
+    <!-- Decorative elements -->
+    <circle cx="300" cy="50" r="2" fill="white"/>
+    <circle cx="900" cy="70" r="3" fill="white"/>
+    <circle cx="200" cy="350" r="2" fill="white"/>
+    <circle cx="1000" cy="330" r="3" fill="white"/>
+    <circle cx="600" cy="30" r="2" fill="white"/>
+    <circle cx="500" cy="370" r="3" fill="white"/>
+  </g>
+</svg>

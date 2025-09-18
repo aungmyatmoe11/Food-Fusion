@@ -1,0 +1,17 @@
+<svg width="1200" height="600" viewBox="0 0 1200 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="heroGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f97316;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ea580c;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#heroGradient)"/>
+  <g opacity="0.1">
+    <circle cx="200" cy="150" r="80" fill="white"/>
+    <circle cx="1000" cy="450" r="120" fill="white"/>
+    <circle cx="600" cy="100" r="60" fill="white"/>
+    <circle cx="300" cy="500" r="90" fill="white"/>
+  </g>
+  <text x="600" y="300" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="48" font-weight="bold">FoodFusion</text>
+  <text x="600" y="350" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="24" opacity="0.9">Culinary Excellence</text>
+</svg>

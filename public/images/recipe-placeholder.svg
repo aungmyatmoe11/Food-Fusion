@@ -1,0 +1,45 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fef3c7;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#fde68a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f59e0b;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="300" height="200" fill="url(#bg)"/>
+
+  <!-- Plate -->
+  <ellipse cx="150" cy="120" rx="80" ry="50" fill="white" opacity="0.9"/>
+  <ellipse cx="150" cy="115" rx="70" ry="45" fill="white" opacity="0.7"/>
+
+  <!-- Food elements -->
+  <g opacity="0.8">
+    <!-- Main dish -->
+    <ellipse cx="150" cy="110" rx="40" ry="25" fill="#dc2626"/>
+    <ellipse cx="150" cy="105" rx="35" ry="20" fill="#ef4444"/>
+
+    <!-- Garnish -->
+    <circle cx="130" cy="100" r="8" fill="#16a34a"/>
+    <circle cx="170" cy="95" r="6" fill="#22c55e"/>
+    <circle cx="140" cy="120" r="5" fill="#84cc16"/>
+    <circle cx="160" cy="125" r="7" fill="#16a34a"/>
+
+    <!-- Herbs -->
+    <ellipse cx="120" cy="90" rx="3" ry="8" fill="#16a34a"/>
+    <ellipse cx="180" cy="85" rx="3" ry="8" fill="#16a34a"/>
+    <ellipse cx="110" cy="105" rx="3" ry="8" fill="#16a34a"/>
+    <ellipse cx="190" cy="100" rx="3" ry="8" fill="#16a34a"/>
+  </g>
+
+  <!-- Steam -->
+  <g opacity="0.4">
+    <path d="M140 80 Q145 70 150 80 Q155 70 160 80" stroke="white" stroke-width="2" fill="none"/>
+    <path d="M145 75 Q150 65 155 75 Q160 65 165 75" stroke="white" stroke-width="2" fill="none"/>
+    <path d="M150 70 Q155 60 160 70 Q165 60 170 70" stroke="white" stroke-width="2" fill="none"/>
+  </g>
+
+  <!-- Decorative border -->
+  <rect x="5" y="5" width="290" height="190" stroke="#f59e0b" stroke-width="2" fill="none" rx="8"/>
+</svg>
